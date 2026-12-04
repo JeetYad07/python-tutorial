@@ -11,8 +11,8 @@ tea_varities[1] = "Masala"
 # tea_varities = ["lemon"]
 tea_varities = ["Black","Green","Oolong","Ginger"]
 # tea_varities[1:2] = ["lemon"]
-# tea_varities[1:1] 1->not include 1
-# print(tea_varities[1:1])
+# tea_varities[1:1] #1->not include 1
+print(tea_varities[1:1])
 # tea_varities[1:1] = ["test","test"] 
 # print(tea_varities)
 # print(tea_varities[1:3])
@@ -35,13 +35,13 @@ tea_varities = ["Black","Green","Oolong","Ginger"]
 # pop() remove last value
 # tea_varities.pop()
 # print(tea_varities)
-print(tea_varities)
+# print(tea_varities)
 tea_varities.insert(1,"Masala") # shift index one position
 
 
 # tea_varities_copy = tea_varities # it will have same reference in memory to avoid it
 tea_varities_copy = tea_varities.copy() # in memory a new copy with diff refernce will create
-print(tea_varities_copy)
+# print(tea_varities_copy)
 tea_varities.insert(0,"Coffee")
 print(tea_varities)
 

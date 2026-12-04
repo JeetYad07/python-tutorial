@@ -3,7 +3,7 @@ chai_types = {"Masala":"Spice", "Ginger":"Zesty","Green":"Fresh"}
 # print(chai_types)
 # access particular val
 # print(chai_types["Masala"])
-chai_types["Green"] = "Refresh"
+# chai_types["Green"] = "Refresh"
 # print(chai_types)
 # print(chai_types.get("Ginger"))
 
@@ -14,8 +14,8 @@ chai_types["Green"] = "Refresh"
 # for chai in chai_types:
 #     print(chai,chai_types[chai]) # access key, val
 
-# for key, value in chai_types.items():
-#     print(key,value)
+for key, value in chai_types.items():
+    print(key,value)
 # print(len(chai_types)) # 3 items(key,val)
 
 # to add any val
@@ -44,15 +44,15 @@ tea_shop = {
 # print(tea_shop["chai"]["Ginger"])
 
 # squared_num = {x:x**2 for x in range(6)}
-# # print(squared_num)
+# print(squared_num)
 # # to remove all val, method=> clear()
 # squared_num.clear()
 # # print(squared_num)
 
 keys = ["Masala","Ginger","Lemon"]
-print(keys)
+# print(keys)
 default_val = "Delicious"
-new_dic = dict.fromkeys(keys,default_val)
-print(new_dic)
-new_dic = dict.fromkeys(keys,keys)
-print(new_dic)
+# new_dic = dict.fromkeys(keys,default_val)
+# print(new_dic)
+# new_dic = dict.fromkeys(keys,keys)
+# print(new_dic)

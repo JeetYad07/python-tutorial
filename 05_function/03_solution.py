@@ -6,4 +6,5 @@ def multiply(p1,p2):
     return p1*p2
 
 res = multiply('h',3)
-print(res)
+res1 = multiply(3,'h')
+print(res1)

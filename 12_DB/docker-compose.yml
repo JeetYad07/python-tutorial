@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18
+    container_name: postgres_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres   # local dev only - change for anything real
+      POSTGRES_DB: mydb
+    ports:
+      - "5432:5432"   # make sure nothing else on your Mac is using port 5432
+    volumes:
+      - pgdata:/var/lib/postgresql   # named volume keeps data after the container is removed
+
+volumes:
+  pgdata:

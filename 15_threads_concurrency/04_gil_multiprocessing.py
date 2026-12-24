@@ -8,7 +8,7 @@ def count_steps():
         count += 1
     print(f"Ended the count process...")
 
-if __name__ == "main":
+if __name__ == "__main__":
     start = time.time()
     p1 = Process(target=count_steps,name="Runner-1")
     p2 = Process(target=count_steps,name="Runner-2")

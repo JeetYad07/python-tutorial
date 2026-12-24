@@ -8,7 +8,7 @@ def brew_chai(name):
 
 if __name__ == "__main__":
     chai_makers = [
-        Process(target=brew_chai, args=(f"Chai Maker #{i+1}"),)
+        Process(target=brew_chai, args=(f"Chai Maker #{i+1}",))
         for i in range(3)
     ]
 

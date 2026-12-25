@@ -43,6 +43,7 @@ Every folder has its own **`Readme.md`** with plain-English explanations, chai-s
 | 14 | [`14_Generators`](14_Generators/Readme.md) | `yield`, infinite generators, `send()`, `yield from` |
 | 15 | [`15_threads_concurrency`](15_threads_concurrency/Readme.md) | Threads vs processes, the GIL, locks, queues |
 | 16 | [`16_aysnc_python`](16_aysnc_python/Readme.md) | `asyncio`, mixing in threads and processes, daemons, race conditions, deadlocks |
+| 17 | [`17_pydantic`](17_pydantic/Readme.md) | Data validation: models, `Field`, validators, nested models, serialization |
 
 ---
 
@@ -55,6 +56,7 @@ functions ─► scope (closures) ─► decorators
 OOP ─► @property / @staticmethod (decorators in action)
 files + errors ─► SQLite ─► PostgreSQL
 APIs ─► threads ─► async
+OOP + type hints ─► Pydantic (validating API / JSON data)
 ```
 
 ---

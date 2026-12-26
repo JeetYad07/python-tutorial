@@ -45,6 +45,12 @@ Every folder has its own **`Readme.md`** with plain-English explanations, chai-s
 | 16 | [`16_aysnc_python`](16_aysnc_python/Readme.md) | `asyncio`, mixing in threads and processes, daemons, race conditions, deadlocks |
 | 17 | [`17_pydantic`](17_pydantic/Readme.md) | Data validation: models, `Field`, validators, nested models, serialization |
 
+### 🤖 Stage 5: Generative AI
+
+| # | Folder | What you'll learn |
+|---|---|---|
+| 18 | [`18_Generative_foundation`](18_Generative_foundation/Readme.md) | How LLMs work: tokens, embeddings, attention, the Transformer |
+
 ---
 
 ## 🧭 How Topics Connect
@@ -57,6 +63,7 @@ OOP ─► @property / @staticmethod (decorators in action)
 files + errors ─► SQLite ─► PostgreSQL
 APIs ─► threads ─► async
 OOP + type hints ─► Pydantic (validating API / JSON data)
+tokens ─► embeddings ─► attention ─► Transformer (how LLMs work)
 ```
 
 ---

@@ -50,6 +50,10 @@ Every folder has its own **`Readme.md`** with plain-English explanations, chai-s
 | # | Folder | What you'll learn |
 |---|---|---|
 | 18 | [`18_Generative_foundation`](18_Generative_foundation/Readme.md) | How LLMs work: tokens, embeddings, attention, the Transformer |
+| 19 | [`19_API_Setup_Intergration`](19_API_Setup_Intergration/Readme.md) | API keys, `.env`, message roles, first calls to OpenAI and Gemini |
+| 20 | [`20_Prompting`](20_Prompting/Readme.md) | Zero-shot, few-shot, chain-of-thought and persona prompting |
+| 21 | [`21_Prompt_Serialization_Instruction`](21_Prompt_Serialization_Instruction/Readme.md) | Chat templates: Alpaca, ChatML, `[INST]`, and why they matter |
+| 22 | [`22_Local_LLM_Deployment`](22_Local_LLM_Deployment/Readme.md) | Run models locally with Ollama, serve them with FastAPI |
 
 ---
 
@@ -64,6 +68,7 @@ files + errors ─► SQLite ─► PostgreSQL
 APIs ─► threads ─► async
 OOP + type hints ─► Pydantic (validating API / JSON data)
 tokens ─► embeddings ─► attention ─► Transformer (how LLMs work)
+API calls ─► prompting ─► chat templates ─► local LLMs (Ollama + FastAPI)
 ```
 
 ---

@@ -13,7 +13,7 @@ response = client.chat.completions.create(
     model="gpt-4o-mini",
     messages=[
         {"role":"system","content":SYSTEM_PROMPT},
-        {"role":"user", "content":"Can you tell me  funny joke"}
+        {"role":"user", "content":"Write a python code to generate jokes"}
     ]
 )
 

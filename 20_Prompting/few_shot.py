@@ -25,7 +25,7 @@ A: {{"code": null,"isCodingQuestion":false}}
 
 Q: Hey, Write a code in python for adding two numbers.
 A: {{"code": "def sum(a,b):
-        return a+b","isCodingQuestion":false}}
+        return a+b","isCodingQuestion":True}}
 
 
 """
@@ -34,8 +34,10 @@ response = client.chat.completions.create(
     model="gpt-4o-mini",
     messages=[
         {"role":"system","content":SYSTEM_PROMPT},
-        {"role":"user", "content":"Can you help me to write (a+b) whole square"}
+        {"role":"user", "content":"Write a python program for a+b whole"}
     ]
 )
 
-print("Procoder response: ",response.choices[0].message.content)
+print("\n\nProcoder response: ",response)
+print("\n\nProcoder response: ",response.choices[0])
+print("\n\nProcoder response: ",response.choices[0].message.content)

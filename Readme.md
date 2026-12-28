@@ -54,6 +54,18 @@ Every folder has its own **`Readme.md`** with plain-English explanations, chai-s
 | 20 | [`20_Prompting`](20_Prompting/Readme.md) | Zero-shot, few-shot, chain-of-thought and persona prompting |
 | 21 | [`21_Prompt_Serialization_Instruction`](21_Prompt_Serialization_Instruction/Readme.md) | Chat templates: Alpaca, ChatML, `[INST]`, and why they matter |
 | 22 | [`22_Local_LLM_Deployment`](22_Local_LLM_Deployment/Readme.md) | Run models locally with Ollama, serve them with FastAPI |
+| 23 | [`23_Hugging_face`](23_Hugging_face/Readme.md) | The Hub, `transformers`, pipelines, asking questions about images |
+| 24 | [`24_Agentic_AI_Development`](24_Agentic_AI_Development/Readme.md) | Agents from scratch: tools, the think-act-observe loop, structured output |
+| 25 | [`25_RAG_AI_Agent`](25_RAG_AI_Agent/Readme.md) | Chat with a PDF: chunking, embeddings, Qdrant vector search |
+| 26 | [`26_Scalable_RAG_Using_Async`](26_Scalable_RAG_Using_Async/Readme.md) | Serve many users with job queues: FastAPI, RQ and Valkey |
+| 27 | [`27_multi_model_agent`](27_multi_model_agent/Readme.md) | Send images to an LLM, multimodal vs multi-model systems |
+| 28 | [`28_Agentic_Workflow`](28_Agentic_Workflow/Readme.md) | LangGraph: state, nodes, edges, retries and memory |
+
+### 🌐 Stage 6: Backend APIs
+
+| # | Folder | What you'll learn |
+|---|---|---|
+| 29 | [`29_FastAPI`](29_FastAPI/issue_tracker/Readme.md) | Build a REST API: routes, CRUD, validation, status codes, middleware |
 
 ---
 
@@ -69,6 +81,9 @@ APIs ─► threads ─► async
 OOP + type hints ─► Pydantic (validating API / JSON data)
 tokens ─► embeddings ─► attention ─► Transformer (how LLMs work)
 API calls ─► prompting ─► chat templates ─► local LLMs (Ollama + FastAPI)
+local LLMs ─► Hugging Face ─► multimodal (images + text)
+embeddings ─► RAG ─► scalable RAG (queues + workers)
+Pydantic + prompting ─► agents ─► agentic workflows (LangGraph)
 ```
 
 ---
@@ -84,6 +99,7 @@ python 01_basics/hello_chai.py
 ```
 
 Folder 12 needs **Docker**: `cd 12_DB && docker compose up -d`.
+Folders 25 and 26 need Docker too; see their Readmes.
 
 ---
 
